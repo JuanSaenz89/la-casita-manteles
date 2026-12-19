@@ -1,0 +1,8 @@
+clave,valor,descripcion
+precio_por_metro,14500,Valor interno de la tela por metro lineal (en ARS)
+costo_confeccion,4500,Costo fijo de confeccion y dobladillo (en ARS)
+caida_sugerida,25,Caida sugerida por lado en cm (entre 15 y 40)
+redondeo,500,Redondeo hacia arriba (ej. 500 o 1000)
+multiplicador_especial,1.15,Recargo opcional para telas marcadas como especial (1.15 = +15%)
+precios_definitivos,no,Cambiar a si cuando los precios ya sean los definitivos vigentes
+whatsapp,5491133677830,Numero de WhatsApp con codigo de pais (sin + ni espacios)

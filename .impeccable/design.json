@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-16T15:45:00-03:00",
+  "title": "Design System: LA CASITA — Cinta de Confección",
+  "extensions": {
+    "colorMeta": {
+      "ribbon": {
+        "role": "primary",
+        "displayName": "Botanical Olive Ribbon",
+        "canonical": "#4B5D3B",
+        "tonalRamp": ["#1C2416", "#2A3621", "#37462B", "#4B5D3B", "#667A54", "#8EA17D", "#DCE3D3", "#F2F5EE"]
+      },
+      "ground": {
+        "role": "neutral",
+        "displayName": "Archival Buff",
+        "canonical": "#EAE3D4",
+        "tonalRamp": ["#25211E", "#4A433C", "#71685D", "#9E927E", "#C9BFA9", "#EAE3D4", "#F7F3EA", "#FDFBF7"]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Archival Ink",
+        "canonical": "#25211E",
+        "tonalRamp": ["#141110", "#25211E", "#3D3732", "#5A534A", "#8A8277", "#B8B0A3", "#E2DBD0", "#F7F3EA"]
+      },
+      "warn-ink": {
+        "role": "warning",
+        "displayName": "Burnt Umber Warning",
+        "canonical": "#6D320E",
+        "tonalRamp": ["#331605", "#512409", "#6D320E", "#994C1D", "#C47A42", "#DFAA7E", "#F6E9DC", "#FCF6F0"]
+      }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Display", "purpose": "Primary hero headline (Libre Baskerville 700)." },
+      "headline": { "displayName": "Headline", "purpose": "Section and modal titles (Libre Baskerville 700)." },
+      "title": { "displayName": "Swatch Title", "purpose": "Fabric names on archival plates." },
+      "body": { "displayName": "Body", "purpose": "UI controls, descriptions, and care rules (Figtree)." },
+      "label": { "displayName": "Tabular Data", "purpose": "Centimeter measurements, fabric codes, and ARS estimates (JetBrains Mono)." }
+    },
+    "shadows": [
+      { "name": "paper-lift", "value": "0 4px 14px rgba(37, 33, 30, 0.08)", "purpose": "Subtle elevation when hovering a swatch plate." },
+      { "name": "dialog-sheet", "value": "0 18px 48px rgba(37, 33, 30, 0.24)", "purpose": "Top-layer modal elevation for the fabric detail sheet." }
+    ],
+    "motion": [
+      { "name": "ease-out-expo", "value": "cubic-bezier(0.16, 1, 0.3, 1)", "purpose": "Ribbon weaving transitions, swatch lift, and button feedback." }
+    ],
+    "breakpoints": [
+      { "name": "mobile", "value": "390px" },
+      { "name": "tablet", "value": "640px" },
+      { "name": "desktop-atelier", "value": "1024px" },
+      { "name": "wide-grid", "value": "1320px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Notched Ribbon Button",
+      "kind": "button",
+      "refersTo": "button-ribbon",
+      "description": "Primary WhatsApp conversion button with ribbon chevron notch and target-ring indicator.",
+      "html": "<a class=\"ds-btn-ribbon\" href=\"#\"><span>Consultar esta tela por WhatsApp</span><span class=\"ds-target-ring\" aria-hidden=\"true\"></span></a>",
+      "css": ".ds-btn-ribbon { display: inline-flex; align-items: center; justify-content: space-between; gap: 14px; padding: 12px 20px 12px 18px; background: var(--ribbon, #A82026); color: var(--surface-elevated, #FDFBF7); text-decoration: none; font-family: 'Figtree', sans-serif; font-size: 0.92rem; font-weight: 700; clip-path: polygon(0 0, calc(100% - 10px) 0, 100% 50%, calc(100% - 10px) 100%, 0 100%); transition: background-color 0.2s cubic-bezier(0.16, 1, 0.3, 1); } .ds-btn-ribbon:hover { background: var(--ribbon-deep, #83171C); } .ds-btn-ribbon:focus-visible { outline: 2px solid var(--ribbon, #A82026); outline-offset: 3px; } .ds-target-ring { width: 14px; height: 14px; border-radius: 50%; border: 2px solid #FDFBF7; position: relative; } .ds-target-ring::after { content: ''; position: absolute; inset: 3px; border-radius: 50%; background: #FDFBF7; opacity: 0; transition: opacity 0.2s; } .ds-btn-ribbon:hover .ds-target-ring::after { opacity: 1; }"
+    },
+    {
+      "name": "Archival Swatch Plate",
+      "kind": "card",
+      "refersTo": "swatch-card",
+      "description": "Square fabric sample card framed on warm parchment with specimen code and live estimated price.",
+      "html": "<button type=\"button\" class=\"ds-swatch-card\"><div class=\"ds-swatch-media\"><span class=\"ds-swatch-code\">B-21</span></div><span class=\"ds-swatch-name\">Eucalipto Azul</span><span class=\"ds-swatch-family\">Botánicos y Florales</span><div class=\"ds-swatch-price-line\"><span class=\"ds-swatch-price\">$39.000</span><span class=\"ds-swatch-cta\">Ver ficha →</span></div></button>",
+      "css": ".ds-swatch-card { width: 210px; text-align: left; padding: 8px 8px 11px; border: 1px solid var(--rule, #C9BFA9); border-radius: 2px; background: var(--surface, #F7F3EA); color: var(--ink, #25211E); display: flex; flex-direction: column; gap: 6px; cursor: pointer; transition: transform 0.22s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.2s, box-shadow 0.22s; } .ds-swatch-card:hover { transform: translateY(-2px); border-color: var(--ribbon, #A82026); box-shadow: 0 4px 14px rgba(37, 33, 30, 0.08); } .ds-swatch-media { height: 150px; background: #B8C4B9; position: relative; border-radius: 1px; } .ds-swatch-code { position: absolute; top: 6px; left: 6px; padding: 2px 6px; background: rgba(37, 33, 30, 0.84); color: #FDFBF7; font-family: 'JetBrains Mono', monospace; font-size: 0.68rem; border-radius: 2px; } .ds-swatch-name { font-family: 'Libre Baskerville', serif; font-size: 0.88rem; font-weight: 700; } .ds-swatch-family { font-family: 'Figtree', sans-serif; font-size: 0.74rem; color: var(--ink-muted, #5A534A); } .ds-swatch-price-line { margin-top: 4px; padding-top: 6px; border-top: 1px solid rgba(201, 191, 169, 0.65); display: flex; justify-content: space-between; align-items: baseline; } .ds-swatch-price { font-family: 'JetBrains Mono', monospace; font-size: 0.84rem; font-weight: 600; color: var(--ribbon, #A82026); } .ds-swatch-cta { font-family: 'Figtree', sans-serif; font-size: 0.74rem; font-weight: 600; color: var(--ink-muted, #5A534A); }"
+    },
+    {
+      "name": "Category Filter Tab",
+      "kind": "chip",
+      "refersTo": "category-tab",
+      "description": "Horizontal family filter tab with monospace item count.",
+      "html": "<div class=\"ds-tabs\"><button type=\"button\" class=\"ds-cat-tab ds-cat-tab--active\"><span>Todas</span><span class=\"ds-cat-count\">156</span></button><button type=\"button\" class=\"ds-cat-tab\"><span>Botánicos y Florales</span><span class=\"ds-cat-count\">75</span></button></div>",
+      "css": ".ds-tabs { display: flex; gap: 8px; } .ds-cat-tab { border: 1px solid var(--rule-strong, #9E927E); background: var(--surface, #F7F3EA); color: var(--ink, #25211E); font-family: 'Figtree', sans-serif; font-size: 0.84rem; font-weight: 600; padding: 7px 12px; border-radius: 2px; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; transition: border-color 0.2s, color 0.2s, background-color 0.2s; } .ds-cat-tab:hover { border-color: var(--ribbon, #A82026); color: var(--ribbon, #A82026); } .ds-cat-tab--active { background: var(--ribbon, #A82026); border-color: var(--ribbon, #A82026); color: #FDFBF7; } .ds-cat-count { font-family: 'JetBrains Mono', monospace; font-size: 0.72rem; opacity: 0.82; }"
+    },
+    {
+      "name": "Workshop Stamp Seal",
+      "kind": "custom",
+      "refersTo": "workshop-stamp",
+      "description": "Faded circular workshop ink seal highlighting the 1,50 m fabric width and stain-resistant finish.",
+      "html": "<div class=\"ds-stamp\"><span>ANCHO 1,50 M</span><span>ANTIMANCHAS</span></div>",
+      "css": ".ds-stamp { display: inline-flex; flex-direction: column; align-items: center; justify-content: center; padding: 6px 12px; border: 1px dashed var(--stamp, #645B50); border-radius: 999px; color: var(--stamp, #645B50); font-family: 'JetBrains Mono', monospace; font-size: 9.5px; line-height: 1.25; letter-spacing: 0.08em; transform: rotate(-3deg); opacity: 0.9; }"
+    },
+    {
+      "name": "Dimension Numeric Input",
+      "kind": "input",
+      "refersTo": "input-field",
+      "description": "Tabular numeric input for table dimensions in centimeters.",
+      "html": "<div class=\"ds-field\"><label class=\"ds-label\" for=\"ds-len\">Largo de mesa (cm)</label><input id=\"ds-len\" class=\"ds-input\" type=\"number\" value=\"180\" /></div>",
+      "css": ".ds-field { display: flex; flex-direction: column; gap: 5px; max-width: 180px; } .ds-label { font-family: 'Figtree', sans-serif; font-size: 0.78rem; font-weight: 600; color: var(--ink-muted, #5A534A); } .ds-input { padding: 10px 12px; border: 1px solid var(--rule-strong, #9E927E); border-radius: 2px; background: var(--surface-elevated, #FDFBF7); color: var(--ink, #25211E); font-family: 'JetBrains Mono', monospace; font-size: 1rem; font-weight: 600; font-variant-numeric: tabular-nums; } .ds-input:focus-visible { outline: 2px solid var(--ribbon, #A82026); outline-offset: 2px; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "La Cinta de Confección",
+    "overview": "LA CASITA's interface draws from textile atelier ledgers and museum provenance curation: a single continuous crimson silk ribbon threads the entire experience from fabric specifications (1,50 m width, 100% stain-resistant polyester) through live table measurements and 156 archival swatch plates directly to a pre-filled WhatsApp order.\n\nInstead of a stark white e-commerce template or confusing per-meter fabric tables, every surface sits on warm laid-paper buff with crisp ledger hairlines, subtle paper grain, faded workshop ink stamps, and quiet parchment frames that let 156 vivid floral, linen, tartan, and striped prints speak without chromatic competition.",
+    "keyCharacteristics": [
+      "Continuous crimson silk spine (3px) with circular target-ring nodes marking progress along the tablecloth journey.",
+      "Unwoven gray dashed thread transitions to solid crimson silk once table dimensions are confirmed.",
+      "Archival paper layering (ground -> surface -> surface-elevated) with crisp 1px rules instead of heavy drop shadows.",
+      "Tabular monospace numerals reserved strictly for centimeters, fabric codes (B-21, L-01), and ARS tablecloth estimates."
+    ],
+    "rules": [
+      {
+        "name": "The Neutral Swatch Frame Rule",
+        "body": "Every fabric plate sits on quiet warm parchment (surface) with a 1px rule so none of the 156 prints clash with UI chrome.",
+        "section": "colors"
+      },
+      {
+        "name": "The Single Silk Accent Rule",
+        "body": "Crimson silk (ribbon) is reserved for the continuous spine, active selection/status, primary CTAs, and estimated tablecloth prices — never decorative gradients or background floods.",
+        "section": "colors"
+      },
+      {
+        "name": "The No-Kicker Rule",
+        "body": "Headings carry their own hierarchy with more space above than below; never place tiny all-caps eyebrow labels above headings.",
+        "section": "typography"
+      },
+      {
+        "name": "The Flat-By-Default Rule",
+        "body": "At rest, cards and panels rely on 1px borders and paper tone shifts; shadows activate only on hover, sticky bars, or modal overlays.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do keep every swatch plate framed on quiet parchment (#F7F3EA) with a uniform 1px rule (#C9BFA9).",
+      "Do theme native browser surfaces (::selection, caret-color, accent-color, scrollbar-color, :focus-visible, tabular-nums) from the archival palette.",
+      "Do always display the estimated finished tablecloth price (and honest > 1,50 m guidance) rather than raw per-meter fabric prices.",
+      "Do keep the continuous crimson ribbon anchored to real workflow states (dashed unwoven thread when pending, solid silk when quoted)."
+    ],
+    "donts": [
+      "Don't add kickers/eyebrow labels above headings or colored border-left / border-right strips thicker than 1px on cards or callouts.",
+      "Don't nest cards inside cards or add fake cart/checkout chrome.",
+      "Don't substitute bare emojis or unicode glyphs for authored 1.5px-stroke SVG icons."
+    ]
+  }
+}

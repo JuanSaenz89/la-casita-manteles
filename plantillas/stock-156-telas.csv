@@ -1,0 +1,157 @@
+codigo,nombre,disponible,tarifa
+L-01,Lino Rosa,si,standard
+L-02,Lino Natural,si,standard
+L-03,Lino Salvia,si,standard
+L-04,Negro Jaspeado,si,standard
+L-05,Lino Aquamarina,si,standard
+L-06,Lino Gris,si,standard
+L-07,Lino Plata,si,standard
+L-08,Lino Celeste,si,standard
+L-09,Lino Trigo,si,standard
+E-01,Escocés Grafito,si,standard
+E-02,Escocés Oliva Suave,si,standard
+E-03,Escocés Oliva,si,standard
+E-04,Escocés Arena,si,standard
+E-05,Escocés Arena Suave,si,standard
+E-06,Escocés Gris Perla,si,standard
+E-07,Escocés Azul Marino,si,standard
+E-08,Escocés Girasol,si,standard
+E-09,Escocés Terracota,si,standard
+E-10,Escocés Aero,si,standard
+E-11,Escocés Peonía,si,standard
+E-12,Escocés Negro,si,standard
+E-13,Escocés Tostado,si,standard
+E-14,Escocés Natural,si,standard
+E-15,Escocés Lino Gris,si,standard
+E-16,Escocés Oliva y Arena,si,standard
+R-01,Toldo Guardapampa Arena,si,standard
+R-02,Toldo Guardapampa Gris,si,standard
+R-03,Toldo Guardapampa Azul,si,standard
+R-04,Toldo Guardapampa Negro,si,standard
+R-05,Toldo Náuticas Gris,si,standard
+R-06,Toldo Náuticas Aero,si,standard
+R-07,Toldo Topo,si,standard
+R-08,Toldo Plomo,si,standard
+R-09,Toldo Verde Seco,si,standard
+R-10,Toldo Clásico Negro,si,standard
+R-11,Toldo Sol,si,standard
+R-12,Toldo Verde Seco II,si,standard
+R-13,Toldo Aero,si,standard
+R-14,Toldo Terracota,si,standard
+R-15,Toldo Arena,si,standard
+R-16,Toldo Gris,si,standard
+R-17,Toldo Cacao y Menta,si,standard
+R-18,Toldo Nogal y Bruma,si,standard
+R-19,Toldo Oliva y Rosa,si,standard
+R-20,Toldo Medianoche,si,standard
+R-21,Toldo Cereza y Cielo,si,standard
+R-22,Toldo Ciruela,si,standard
+R-23,Toldo Malbec,si,standard
+G-01,Arlequín Malbec,si,standard
+G-02,Arlequín Ciruela,si,standard
+G-03,Arlequín Nogal y Bruma,si,standard
+G-04,Arlequín Oliva y Rosa,si,standard
+G-05,Arlequín Cereza y Cielo,si,standard
+G-06,Arlequín Cacao y Menta,si,standard
+G-07,Arlequín Medianoche,si,standard
+G-08,Arlequín Fucsia y Mandarina,si,standard
+G-09,Geométrico Tropical,si,standard
+G-10,Geométrico Cereza y Cielo,si,standard
+G-11,Geométrico Oliva y Rosa,si,standard
+G-12,Geométrico Malbec,si,standard
+G-13,Geométrico Ciruela,si,standard
+G-14,Geométrico Tierra y Cielo,si,standard
+G-15,Geométrico Cacao y Menta,si,standard
+G-16,Geométrico Medianoche,si,standard
+B-01,Acanto Gris y Oliva,si,standard
+B-02,Almendros Celeste,si,standard
+B-03,Almendro Natural,si,standard
+B-04,Amapolas Art Nouveau,si,standard
+B-05,Amapolas Coral,si,standard
+B-06,Amapolas Ocre y Azul,si,standard
+B-07,Amapolas Rojas,si,standard
+B-08,Anémonas Rosa,si,standard
+B-09,Arándanos Silvestres,si,standard
+B-10,Azahar y Coral,si,standard
+B-11,Botánico Silvestre,si,standard
+B-12,Camelias Rosa,si,standard
+B-13,Cereza Rosa,si,standard
+B-14,Cerezo Celeste,si,standard
+B-15,Cítrico Fresco,si,standard
+B-16,Claveles Borgoña,si,standard
+B-17,Claveles Tostado,si,standard
+G-17,Damasco Blanco y Arena,si,standard
+G-18,Damasco Botánico Oliva,si,standard
+G-19,Damasco Botánico Visón,si,standard
+G-20,Damasco Gris y Topo,si,standard
+B-18,Enredadera Bordada Gris,si,standard
+B-19,Enredadera Bordada Natural,si,standard
+B-20,Escenas Clásicas Azul,si,standard
+B-21,Eucalipto Azul,si,standard
+B-22,Eucalipto Índigo,si,standard
+B-23,Eucalipto Tierra,si,standard
+B-24,Eucalipto Verde,si,standard
+B-25,Eucalipto y Piñas,si,standard
+B-26,Flores Nórdicas Arena,si,standard
+B-27,Follaje Otoñal,si,standard
+B-28,Follaje Visón,si,standard
+B-29,Frutillas del Bosque,si,standard
+B-30,Ginkgo Gris,si,standard
+B-31,Ginkgo Natural,si,standard
+B-32,Ginkgo Petróleo,si,standard
+B-33,Glicinas Gris,si,standard
+B-34,Glicinas Lino,si,standard
+B-35,Grabado Botánico Azul,si,standard
+B-36,Grabado Botánico Gris,si,standard
+B-37,Grabado Botánico Oliva,si,standard
+B-38,Guarda Floral Oliva,si,standard
+B-39,Helechos Gris,si,standard
+B-40,Helechos Natural,si,standard
+B-41,Hierbas Aromáticas,si,standard
+B-42,Higos Botánicos,si,standard
+B-43,Hojas Aqua y Oliva,si,standard
+B-44,Hojas Azul y Salvia,si,standard
+B-45,Hojas Carbón,si,standard
+B-46,Hojas Otoño Suave,si,standard
+B-47,Hojas Tierra,si,standard
+B-48,Hongos del Bosque,si,standard
+B-49,Hortensias Azul,si,standard
+B-50,Laurel Lino Gris,si,standard
+B-51,Laurel Lino,si,standard
+B-52,Lianas Rosa,si,standard
+B-53,Limones y Azahar Gris,si,standard
+B-54,Magnolias Blancas,si,standard
+B-55,Magnolias Lila,si,standard
+B-56,Mariposas Botánicas,si,standard
+B-57,Naranjos,si,standard
+B-58,Olivo y Azahar,si,standard
+B-59,Olivos Azul Profundo,si,standard
+B-60,Orquídeas Borgoña,si,standard
+B-61,Pájaros Lino Celeste,si,standard
+B-62,Pájaros Lino Natural,si,standard
+B-63,Pájaros y Claveles,si,standard
+B-64,Pájaros y Lilas,si,standard
+B-65,Palmeras Ocre y Gris,si,standard
+B-66,Pasionarias Lino,si,standard
+B-67,Peonías Vintage,si,standard
+B-68,Peonías y Aves Salvia,si,standard
+B-69,Peonías y Aves Verde Musgo,si,standard
+B-70,Ramas Eucalipto y Azahar,si,standard
+B-71,Ramas Salvia,si,standard
+B-72,Ramas Sepia,si,standard
+B-73,Ramilletes Arena,si,standard
+R-24,Selva Rayada,si,standard
+B-74,Silvestre Oliva,si,standard
+B-75,Suculentas y Rosas,si,standard
+N-01,Campanas de Invierno,si,standard
+N-02,Navidad Nórdica,si,standard
+N-03,Arlequín Navideño,si,standard
+N-04,Bosque Nevado,si,standard
+N-05,Cardenales,si,standard
+N-06,Copos de Nieve,si,standard
+N-07,Flor de Nochebuena,si,standard
+N-08,Lazos de Navidad,si,standard
+N-09,Terciopelo Navidad,si,standard
+N-10,Piñas Navideño,si,standard
+N-11,Oro y Acebo,si,standard
+N-12,Magnolias de Invierno,si,standard

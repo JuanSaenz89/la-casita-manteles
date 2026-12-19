@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LA CASITA — Catálogo y Cotizador de Manteles a Medida</title>
+    <meta
+      name="description"
+      content="Elegí entre 156 telas 100% poliéster antimanchas de LA CASITA, ingresá la medida de tu mesa y cotizá tu mantel a medida al instante por WhatsApp."
+    />
+    <meta name="theme-color" content="#EAE3D4" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="es_AR" />
+    <meta property="og:site_name" content="LA CASITA" />
+    <meta property="og:title" content="LA CASITA — Catálogo y Cotizador de Manteles a Medida" />
+    <meta
+      property="og:description"
+      content="156 telas 100% poliéster antimanchas (ancho 1,50 m). Elegí tu estampado, cargá las medidas de tu mesa y consultá directo por WhatsApp."
+    />
+    <meta property="og:url" content="https://juansaenz89.github.io/la-casita-manteles/" />
+    <meta property="og:image" content="https://juansaenz89.github.io/la-casita-manteles/og-la-casita.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="LA CASITA — Catálogo de 156 telas antimanchas para manteles a medida" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="LA CASITA — Manteles a medida" />
+    <meta
+      name="twitter:description"
+      content="Elegí entre 156 telas antimanchas y cotizá el mantel exacto para tu mesa."
+    />
+    <meta name="twitter:image" content="https://juansaenz89.github.io/la-casita-manteles/og-la-casita.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <a class="skip-link" href="#catalogo">Saltar al catálogo de telas</a>
+
+    <div class="sticky-measure-bar" id="sticky-measure-bar" aria-live="polite" aria-hidden="true">
+      <div class="sticky-measure-info">
+        <span class="sticky-measure-text" id="sticky-measure-text">Mesa 180 × 90 cm · Caída 25 cm</span>
+        <span class="sticky-measure-price tabular" id="sticky-measure-price"></span>
+      </div>
+      <button type="button" class="sticky-edit-btn" id="sticky-edit-btn">Cambiar medida</button>
+    </div>
+
+    <div class="page-shell">
+      <aside class="atelier-rail" aria-label="Configuración de mesa y marca">
+        <div class="ribbon-spine" aria-hidden="true">
+          <span class="ribbon-segment ribbon-segment--intro"></span>
+          <span class="ribbon-segment ribbon-segment--measure" id="ribbon-measure-seg"></span>
+          <span class="ribbon-segment ribbon-segment--catalog"></span>
+        </div>
+
+        <header class="brand-header">
+          <span class="ribbon-node ribbon-node--solid" aria-hidden="true"></span>
+          <div class="brand-bar">
+            <div class="brand-mark">
+              <svg class="brand-emblem" viewBox="0 0 32 32" width="28" height="28" fill="none" aria-hidden="true">
+                <path d="M5 14.5L16 5.5L27 14.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+                <path d="M8.5 12.5V26.5H23.5V12.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+                <path d="M16 23V15.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" />
+                <path d="M16 18.5C16 15.5 19.5 14.2 20.5 14.2C20.5 16.8 18.8 18.5 16 18.5Z" stroke="currentColor" stroke-width="1.35" stroke-linejoin="round" />
+                <path d="M16 20.5C16 18 13 17 12 17C12 19.2 13.5 20.5 16 20.5Z" stroke="currentColor" stroke-width="1.35" stroke-linejoin="round" />
+              </svg>
+              <span class="brand-name">LA CASITA</span>
+            </div>
+            <div class="workshop-stamp" aria-label="Ancho 1,50 m · 100% Poliéster Antimanchas">
+              <span>ANCHO 1,50 M</span>
+              <span>ANTIMANCHAS</span>
+            </div>
+          </div>
+
+          <h1 class="hero-title">Elegancia que acompaña cada momento.</h1>
+          <p class="hero-lead">
+            156 telas 100% poliéster antimanchas. Ingresá tu mesa y sabé al instante cuánto sale tu mantel terminado.
+          </p>
+
+          <dl class="spec-ledger">
+            <div>
+              <dt>Tela</dt>
+              <dd>100% Poliéster</dd>
+            </div>
+            <div>
+              <dt>Ancho</dt>
+              <dd class="tabular">1,50 m</dd>
+            </div>
+            <div>
+              <dt>Cuidado</dt>
+              <dd>Sin blanqueador</dd>
+            </div>
+          </dl>
+        </header>
+
+        <section class="measure-panel" id="cotizador" aria-labelledby="measure-heading">
+          <span class="ribbon-node" id="measure-node" aria-hidden="true"></span>
+          <div class="measure-head">
+            <h2 id="measure-heading" tabindex="-1">Medidas de tu mesa</h2>
+            <div class="measure-head-actions">
+              <span class="measure-status" id="measure-status">Ejemplo · 6 pers.</span>
+              <button
+                type="button"
+                class="measure-toggle-btn"
+                id="measure-toggle-btn"
+                aria-expanded="false"
+                aria-controls="measure-body"
+              >
+                Cambiar medida
+              </button>
+            </div>
+          </div>
+
+          <div class="measure-compact" id="measure-compact" aria-live="polite">
+            <div class="measure-compact-main">
+              <span class="measure-compact-text" id="measure-compact-text">Rectangular · 180 × 90 cm · Caída 25 cm</span>
+              <span class="measure-compact-price tabular" id="measure-compact-price">$39.000</span>
+            </div>
+            <p class="measure-compact-note" id="measure-compact-note">
+              Precio orientativo — Joaquina confirma el valor final y stock por WhatsApp.
+            </p>
+          </div>
+
+          <div class="measure-body" id="measure-body">
+            <div class="preset-row" role="group" aria-label="Medidas rápidas de mesa">
+              <span class="preset-label">Rápidas:</span>
+              <div class="preset-buttons" id="preset-buttons"></div>
+            </div>
+
+            <fieldset class="shape-fieldset">
+              <legend class="sr-only">Forma de la mesa</legend>
+              <div class="shape-grid shape-grid--two">
+                <label class="shape-option">
+                  <input type="radio" name="shape" value="rectangular" checked />
+                  <svg viewBox="0 0 24 16" width="22" height="15" fill="none" aria-hidden="true">
+                    <rect x="1.5" y="1.5" width="21" height="13" rx="1.5" stroke="currentColor" stroke-width="1.5" />
+                  </svg>
+                  <span>Rectangular</span>
+                </label>
+                <label class="shape-option">
+                  <input type="radio" name="shape" value="cuadrada" />
+                  <svg viewBox="0 0 18 18" width="16" height="16" fill="none" aria-hidden="true">
+                    <rect x="1.5" y="1.5" width="15" height="15" rx="1.5" stroke="currentColor" stroke-width="1.5" />
+                  </svg>
+                  <span>Cuadrada</span>
+                </label>
+              </div>
+            </fieldset>
+
+            <div class="dimension-inputs" id="dimension-inputs">
+              <div class="field-group" data-for-shape="rectangular">
+                <label for="input-length">Largo de mesa (cm)</label>
+                <input
+                  id="input-length"
+                  type="number"
+                  inputmode="numeric"
+                  min="40"
+                  max="500"
+                  step="1"
+                  placeholder="Ej. 180"
+                  value="180"
+                  aria-describedby="quote-error-msg"
+                />
+              </div>
+              <div class="field-group" data-for-shape="rectangular">
+                <label for="input-width">Ancho de mesa (cm)</label>
+                <input
+                  id="input-width"
+                  type="number"
+                  inputmode="numeric"
+                  min="40"
+                  max="300"
+                  step="1"
+                  placeholder="Ej. 90"
+                  value="90"
+                  aria-describedby="quote-error-msg"
+                />
+              </div>
+              <div class="field-group" data-for-shape="cuadrada" hidden>
+                <label for="input-side">Lado de mesa (cm)</label>
+                <input
+                  id="input-side"
+                  type="number"
+                  inputmode="numeric"
+                  min="40"
+                  max="300"
+                  step="1"
+                  placeholder="Ej. 100"
+                  value="100"
+                  aria-describedby="quote-error-msg"
+                />
+              </div>
+            </div>
+
+            <p id="quote-error-msg" class="inline-error" role="alert" hidden></p>
+
+            <div class="drop-control">
+              <div class="drop-header">
+                <label for="input-drop">Caída por lado</label>
+                <output id="drop-output" for="input-drop" class="tabular">25 cm · Clásica</output>
+              </div>
+              <input id="input-drop" type="range" min="15" max="40" step="5" value="25" />
+              <div class="drop-ticks tabular" aria-hidden="true">
+                <span>15 cm</span>
+                <span>25 cm (sugerida)</span>
+                <span>40 cm</span>
+              </div>
+              <div class="drape-diagram" id="drape-diagram" aria-hidden="true">
+                <svg viewBox="0 0 260 66" width="260" height="66" fill="none">
+                  <line x1="20" y1="60" x2="240" y2="60" stroke="#C9BFA9" stroke-width="1" stroke-dasharray="3 3" />
+                  <rect x="64" y="16" width="132" height="6" rx="1" fill="#9E927E" />
+                  <rect x="74" y="22" width="5" height="38" fill="#B5A996" />
+                  <rect x="181" y="22" width="5" height="38" fill="#B5A996" />
+                  <path id="drape-cloth-path" d="M 58 40 L 58 14 L 202 14 L 202 40" stroke="#4B5D3B" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+                  <line id="drape-measure-line" x1="212" y1="14" x2="212" y2="40" stroke="#5A534A" stroke-width="1.2" />
+                  <line id="drape-tick-top" x1="208" y1="14" x2="216" y2="14" stroke="#5A534A" stroke-width="1.2" />
+                  <line id="drape-tick-bot" x1="208" y1="40" x2="216" y2="40" stroke="#5A534A" stroke-width="1.2" />
+                  <text id="drape-svg-label" x="220" y="30" fill="#5A534A" font-family="JetBrains Mono, monospace" font-size="10" font-weight="600">25 cm</text>
+                </svg>
+              </div>
+            </div>
+
+            <div class="quote-summary" id="quote-summary" aria-live="polite"></div>
+
+            <div class="rail-footer-actions">
+              <details class="measure-guide">
+                <summary>¿Cómo medir tu mesa?</summary>
+                <p>
+                  Medí el borde superior de la mesa de punta a punta en centímetros. Nosotros sumamos la caída elegida a cada lado para calcular el tamaño final del mantel. Si tu mesa supera 1,00 m de ancho, revisá que mesa + doble caída no exceda el ancho de tela (1,50 m).
+                </p>
+              </details>
+              <a class="whatsapp-direct" id="wa-direct-desktop" href="#" target="_blank" rel="noopener noreferrer">
+                <svg viewBox="0 0 24 24" width="17" height="17" fill="none" aria-hidden="true">
+                  <path d="M20.5 11.7a8.5 8.5 0 0 1-12.5 7.5L3.5 20.5l1.3-4.3a8.5 8.5 0 1 1 15.7-4.5Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" />
+                  <path d="M9.3 8.8c.2-.4.4-.4.6-.4h.5c.2 0 .4.1.5.4l.7 1.6c.1.2.1.4 0 .6l-.4.5c-.1.2-.2.3-.1.5.4.8 1.1 1.5 1.9 1.9.2.1.3 0 .5-.1l.6-.5c.2-.1.4-.1.6 0l1.5.7c.2.1.3.3.3.5v.5c0 .3-.2.6-.5.8-.5.3-1.2.4-2 .2-1.4-.4-3.1-1.6-4.2-3.2-.7-1-1-1.9-.9-2.7.1-.4.3-.7.5-.8Z" fill="currentColor" />
+                </svg>
+                <span>Consultar a Joaquina · 15-3367-7830</span>
+              </a>
+            </div>
+          </div>
+        </section>
+      </aside>
+
+      <main class="catalog-main" id="catalogo">
+        <section class="catalog-controls" aria-labelledby="catalog-heading">
+          <span class="ribbon-node ribbon-node--solid" aria-hidden="true"></span>
+          <div class="catalog-title-row">
+            <h2 id="catalog-heading">Catálogo de telas</h2>
+            <span class="catalog-count tabular" id="catalog-count">156 diseños</span>
+          </div>
+
+          <div class="search-wrap">
+            <svg class="search-icon" viewBox="0 0 20 20" width="17" height="17" fill="none" aria-hidden="true">
+              <circle cx="9" cy="9" r="6" stroke="currentColor" stroke-width="1.6" />
+              <path d="M13.5 13.5L17.5 17.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+            </svg>
+            <label for="search-input" class="sr-only">Buscar tela por nombre o código</label>
+            <input
+              id="search-input"
+              type="search"
+              placeholder="Buscar tela o código (ej. Lino, B-12)…"
+              autocomplete="off"
+            />
+            <button type="button" class="search-clear" id="search-clear" hidden aria-label="Borrar búsqueda">
+              <svg viewBox="0 0 16 16" width="16" height="16" fill="none" aria-hidden="true">
+                <path d="M4 4L12 12M12 4L4 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+              </svg>
+            </button>
+          </div>
+
+          <div class="category-rail-wrap">
+            <div class="category-rail" id="category-rail" role="group" aria-label="Filtrar por familia de telas"></div>
+          </div>
+
+          <div class="color-rail-wrap">
+            <span class="color-rail-label">Tono:</span>
+            <div class="color-rail" id="color-rail" role="group" aria-label="Filtrar por color dominante"></div>
+          </div>
+        </section>
+
+        <section class="swatch-section" aria-label="Muestras de telas">
+          <div class="swatch-grid" id="swatch-grid"></div>
+          <div class="empty-state" id="empty-state" hidden>
+            <p class="empty-title">No encontramos telas con ese filtro.</p>
+            <p class="empty-copy">Probá con otro nombre o volvé a ver las 156 telas del catálogo.</p>
+            <button type="button" class="btn-secondary" id="reset-filters-btn">Ver todas las telas</button>
+          </div>
+        </section>
+
+        <footer class="site-footer">
+          <span class="ribbon-node ribbon-node--solid" aria-hidden="true"></span>
+          <div class="footer-care">
+            <h2>Calidad que se ve, se siente y dura</h2>
+            <ul class="care-list">
+              <li>100% poliéster con tratamiento antimanchas (ancho de rollo 1,50 m).</li>
+              <li>Fácil lavado en casa y aptas para planchar.</li>
+              <li><strong>No lavar con blanqueadores</strong>, ya que dañan el tratamiento antimanchas.</li>
+            </ul>
+          </div>
+          <div class="footer-close">
+            <div>
+              <p class="footer-brand">LA CASITA · Joaquina Saenz Valiente</p>
+              <p class="footer-note">Diseños que visten tus momentos. Consultas y encargos por WhatsApp al 15-3367-7830.</p>
+            </div>
+            <a class="btn-ribbon" id="wa-footer-btn" href="#" target="_blank" rel="noopener noreferrer">
+              <span>Escribir por WhatsApp</span>
+              <span class="target-ring" aria-hidden="true"></span>
+            </a>
+          </div>
+        </footer>
+      </main>
+    </div>
+
+    <aside class="favorites-tray" id="favorites-tray" aria-label="Telas favoritas para consultar" hidden>
+      <div class="favorites-tray-inner">
+        <div class="favorites-tray-list">
+          <span class="favorites-tray-title" id="favorites-tray-title">Elegidas (0/3)</span>
+          <div class="favorites-chips" id="favorites-chips"></div>
+        </div>
+        <div class="favorites-tray-actions">
+          <button type="button" class="favorites-clear-btn" id="favorites-clear-btn">Limpiar</button>
+          <button type="button" class="favorites-compare-btn" id="favorites-compare-btn" hidden>Comparar</button>
+          <a class="btn-ribbon btn-ribbon--compact" id="favorites-wa-btn" href="#" target="_blank" rel="noopener noreferrer">
+            <span id="favorites-wa-label">Consultar elegidas</span>
+            <span class="target-ring" aria-hidden="true"></span>
+          </a>
+        </div>
+      </div>
+    </aside>
+
+    <dialog id="fabric-dialog" class="fabric-dialog" closedby="any" aria-labelledby="dialog-title">
+      <div class="dialog-shell">
+        <div class="dialog-top">
+          <div class="dialog-title-group">
+            <h2 id="dialog-title" class="dialog-title"></h2>
+            <p id="dialog-meta" class="dialog-meta tabular"></p>
+          </div>
+          <div class="dialog-top-actions">
+            <button type="button" class="dialog-fav-btn" id="dialog-fav-btn" aria-pressed="false" aria-label="Guardar en elegidas">
+              <svg viewBox="0 0 20 20" width="18" height="18" fill="none" aria-hidden="true">
+                <path d="M5 3.5h10a.5.5 0 0 1 .5.5v12.8a.4.4 0 0 1-.66.3L10 13.3l-4.84 3.8a.4.4 0 0 1-.66-.3V4a.5.5 0 0 1 .5-.5Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" />
+              </svg>
+              <span id="dialog-fav-label">Guardar</span>
+            </button>
+            <form method="dialog">
+              <button type="submit" class="dialog-close" aria-label="Cerrar ficha de tela">
+                <svg viewBox="0 0 20 20" width="18" height="18" fill="none" aria-hidden="true">
+                  <path d="M5 5L15 15M15 5L5 15" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+                </svg>
+              </button>
+            </form>
+          </div>
+        </div>
+
+        <div class="dialog-body">
+          <figure class="dialog-figure">
+            <img id="dialog-img" src="./swatches/l-01-lino-rosa.webp" alt="Muestra de tela LA CASITA" width="400" height="400" loading="lazy" />
+            <figcaption id="dialog-caption">100% Poliéster antimanchas · Ancho de rollo 1,50 m · Sin blanqueador</figcaption>
+          </figure>
+
+          <div class="dialog-quote-box">
+            <div class="dialog-quote-head">
+              <h3>Tu mantel a medida</h3>
+              <button type="button" class="link-action" id="dialog-edit-measure">Cambiar medida</button>
+            </div>
+            <div id="dialog-quote-details" class="dialog-quote-details"></div>
+
+            <div class="dialog-actions">
+              <a id="dialog-wa-btn" class="btn-ribbon btn-ribbon--full" href="#" target="_blank" rel="noopener noreferrer">
+                <span>Consultar esta tela por WhatsApp</span>
+                <span class="target-ring" aria-hidden="true"></span>
+              </a>
+              <button type="button" class="btn-share-link" id="dialog-share-btn">
+                <svg viewBox="0 0 20 20" width="16" height="16" fill="none" aria-hidden="true">
+                  <path d="M8.5 11.5L11.5 8.5M7 13.5l-1.5 1.5a2.8 2.8 0 0 1-4-4L3 9.5M13 6.5l1.5-1.5a2.8 2.8 0 0 1 4 4L17 10.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+                </svg>
+                <span id="dialog-share-label">Compartir link con esta tela y medida</span>
+              </button>
+              <p class="wa-reassurance">Abrís WhatsApp con tu consulta prearmada — no es una compra automática.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </dialog>
+
+    <dialog id="compare-dialog" class="fabric-dialog compare-dialog" closedby="any" aria-labelledby="compare-title">
+      <div class="dialog-shell">
+        <div class="dialog-top">
+          <div class="dialog-title-group">
+            <h2 id="compare-title" class="dialog-title">Comparar telas elegidas</h2>
+            <p id="compare-meta" class="dialog-meta tabular"></p>
+          </div>
+          <form method="dialog">
+            <button type="submit" class="dialog-close" aria-label="Cerrar comparador">
+              <svg viewBox="0 0 20 20" width="18" height="18" fill="none" aria-hidden="true">
+                <path d="M5 5L15 15M15 5L5 15" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+              </svg>
+            </button>
+          </form>
+        </div>
+        <div class="compare-body">
+          <div class="compare-grid" id="compare-grid"></div>
+          <div class="compare-footer">
+            <button type="button" class="btn-share-link" id="compare-share-btn">
+              <svg viewBox="0 0 20 20" width="16" height="16" fill="none" aria-hidden="true">
+                <path d="M8.5 11.5L11.5 8.5M7 13.5l-1.5 1.5a2.8 2.8 0 0 1-4-4L3 9.5M13 6.5l1.5-1.5a2.8 2.8 0 0 1 4 4L17 10.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+              </svg>
+              <span id="compare-share-label">Compartir comparación</span>
+            </button>
+            <a id="compare-wa-btn" class="btn-ribbon" href="#" target="_blank" rel="noopener noreferrer">
+              <span id="compare-wa-label">Consultar estas telas por WhatsApp</span>
+              <span class="target-ring" aria-hidden="true"></span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </dialog>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
