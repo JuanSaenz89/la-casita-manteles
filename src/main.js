@@ -362,7 +362,7 @@ function renderPresets() {
 
 function getOrientativeCopy(isExamplePricing) {
   return isExamplePricing
-    ? `Precio orientativo — ${STORE_CONFIG.contactName.split(' ')[0]} confirma el valor final y stock por WhatsApp.`
+    ? 'Precio orientativo — te confirmamos el valor final y stock por WhatsApp.'
     : 'Incluye tela antimanchas y confección a medida.';
 }
 
@@ -797,7 +797,7 @@ function renderDialogContent(fabric) {
         </div>
       </dl>
       <p class="warn-copy" style="margin-top: 10px;">
-        Esta medida supera el ancho estándar de 1,50 m de la tela. Tocá el botón de WhatsApp para consultar confección especial o ajuste de caída con Joaquina.
+        Esta medida supera el ancho estándar de 1,50 m de la tela. Tocá el botón de WhatsApp para consultar confección especial o ajuste de caída.
       </p>
     `;
   } else {

@@ -99,7 +99,7 @@ export function calculateQuote(tableState, fabric = null) {
 }
 
 export function buildWhatsAppUrl(fabricOrList, quote) {
-  const lines = [`Hola Joaquina! Te escribo desde el catálogo de ${STORE_CONFIG.brandName}.`];
+  const lines = [`¡Hola! Te escribo desde el catálogo de ${STORE_CONFIG.brandName}.`];
 
   const fabricList = Array.isArray(fabricOrList)
     ? fabricOrList.filter(Boolean)

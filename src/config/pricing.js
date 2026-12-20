@@ -6,7 +6,6 @@
  */
 export const STORE_CONFIG = {
   brandName: 'LA CASITA',
-  contactName: 'Joaquina Saenz Valiente',
   displayPhone: '15-3367-7830',
   // Formato internacional sin "+" ni espacios (ej. 54911 + número sin 15)
   whatsappNumber: '5491133677830',
