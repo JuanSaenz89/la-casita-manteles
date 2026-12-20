@@ -76,7 +76,7 @@ def main():
     draw.text((left_x, 280), "tu mesa.", fill="#4B5D3B", font=serif_bold)
 
     # Supporting copy
-    draw.text((left_x, 372), "156 telas 100% poliéster antimanchas", fill="#5A534A", font=body_font)
+    draw.text((left_x, 372), "Telas 100% poliéster antimanchas", fill="#5A534A", font=body_font)
     draw.text((left_x, 408), "Ancho 1,50 m · Sin blanqueador", fill="#5A534A", font=body_font)
 
     # Notched crimson ribbon CTA badge

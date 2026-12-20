@@ -475,7 +475,7 @@ function renderCategories() {
     btn.type = 'button';
     btn.className = 'cat-tab';
     btn.setAttribute('aria-pressed', String(state.activeCategory === cat.id));
-    btn.innerHTML = `<span>${cat.label}</span><span class="cat-tab-count">${count}</span>`;
+    btn.innerHTML = `<span>${cat.label}</span>`;
     btn.addEventListener('click', () => {
       state.activeCategory = cat.id;
       renderCategories();
@@ -669,11 +669,6 @@ function renderSwatches() {
   const list = getFilteredFabrics();
   const baseQuote = calculateQuote(state.table);
   const favSet = new Set(state.favoriteIds);
-
-  els.catalogCount.textContent =
-    list.length === fabrics.length
-      ? `${fabrics.length} diseños`
-      : `${list.length} de ${fabrics.length} diseños`;
 
   els.swatchGrid.innerHTML = '';
 
